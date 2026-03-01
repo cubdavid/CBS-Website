@@ -1,0 +1,16 @@
+<svg width="240" height="48" viewBox="0 0 240 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Classroom Behavior Systems logo">
+  <title>Classroom Behavior Systems</title>
+
+  <!-- Mark: tree emblem in a circle -->
+  <circle cx="24" cy="24" r="22" stroke="#6495ED" stroke-width="2.5" fill="white"/>
+  <!-- Tree trunk -->
+  <rect x="21" y="32" width="6" height="8.5" rx="1.5" fill="#36454F"/>
+  <!-- Foliage layers – bottom to top -->
+  <polygon points="24,20 10,33 38,33" fill="#6495ED" opacity="0.38"/>
+  <polygon points="24,14 13,27 35,27" fill="#6495ED" opacity="0.65"/>
+  <polygon points="24,8 16,21 32,21" fill="#6495ED"/>
+
+  <!-- Wordmark -->
+  <text x="56" y="19" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#36454F" letter-spacing="-0.3">Classroom Behavior</text>
+  <text x="56" y="36" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600" fill="#6495ED" letter-spacing="1.5">SYSTEMS</text>
+</svg>
